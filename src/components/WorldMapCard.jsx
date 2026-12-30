@@ -167,7 +167,7 @@ export default function WorldMapCard() {
 
       {/* Interactive Region Chips */}
       <div className="mt-3 flex flex-wrap gap-1.5">
-        {HUBS.slice(0, 6).map((hub) => {
+        {HUBS.map((hub) => {
           const isActive = activeHub?.id === hub.id;
           return (
             <button

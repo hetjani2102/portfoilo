@@ -140,7 +140,7 @@ export default function HomePage() {
                 initial={{ opacity: 0, y: 16 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.55, delay: 0.34 }}
-                className="mt-8 max-w-2xl"
+                className="mt-8 w-full max-w-[760px]"
               >
                 <WorldMapCard />
               </motion.div>
