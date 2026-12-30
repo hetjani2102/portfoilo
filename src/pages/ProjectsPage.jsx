@@ -3,10 +3,12 @@ import { motion } from 'framer-motion';
 import { ArrowUpRight, Globe } from 'lucide-react';
 import { PROJECTS } from '../data/portfolioData';
 import ProjectCard from '../components/ProjectCard';
+import useDocumentTitle from '../hooks/useDocumentTitle';
 
 const CATEGORIES = ['All', 'AI / SaaS', 'Full-Stack', 'Marketplace', 'E-Commerce'];
 
 export default function ProjectsPage() {
+  useDocumentTitle('Projects');
   const [filter, setFilter] = useState('All');
 
   const filtered =

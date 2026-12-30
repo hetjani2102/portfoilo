@@ -10,13 +10,15 @@ import {
 } from 'lucide-react';
 import { PROJECTS } from '../data/portfolioData';
 import { GithubIcon } from '../components/BrandIcons';
+import useDocumentTitle from '../hooks/useDocumentTitle';
 
 export default function ProjectDetailPage() {
   const { id } = useParams();
   const currentIndex = PROJECTS.findIndex((p) => p.id === id);
-  if (currentIndex === -1) return <Navigate to="/projects" replace />;
+  const project = currentIndex === -1 ? null : PROJECTS[currentIndex];
+  useDocumentTitle(project ? project.title : 'Projects');
+  if (!project) return <Navigate to="/projects" replace />;
 
-  const project = PROJECTS[currentIndex];
   const nextProject = PROJECTS[(currentIndex + 1) % PROJECTS.length];
 
   return (

@@ -289,3 +289,76 @@ export const SKILL_GROUPS = [
     ],
   },
 ];
+
+export const PROCESS_STEPS = [
+  {
+    step: '01',
+    title: 'Share Your Idea',
+    description:
+      'Tell me what you want to build, who will use it, and your timeline — no technical jargon needed.',
+  },
+  {
+    step: '02',
+    title: 'Plan & Layout',
+    description:
+      'I map out the pages, key features, and a clean mobile-friendly design so you know exactly what you are getting.',
+  },
+  {
+    step: '03',
+    title: 'Build & Connect',
+    description:
+      'I code the frontend, backend, database, APIs, payment gateways, or AI tools with regular progress updates.',
+  },
+  {
+    step: '04',
+    title: 'Test & Launch',
+    description:
+      'Everything is tested on phones and desktops, published live online, and handed over cleanly so you can grow.',
+  },
+];
+
+export const WHY_WORK_WITH_ME = [
+  {
+    title: 'Mobile-First & Fast',
+    detail: 'Every site is built to look sharp and scroll smoothly on phones, tablets, and laptops.',
+  },
+  {
+    title: 'Plain-English Updates',
+    detail: 'Clear, honest communication at every step so you always know what is ready and what is next.',
+  },
+  {
+    title: 'Complete Delivery',
+    detail: 'From interface design to database, payments, and live deployment — one developer handles it end-to-end.',
+  },
+  {
+    title: 'Clean Code Handover',
+    detail: 'Organized, maintainable code pushed cleanly to GitHub so future updates stay simple.',
+  },
+];
+
+export const PROJECT_TYPES = [
+  'Business Website',
+  'Full-Stack Web App',
+  'Online Store / Payments',
+  'AI Feature / Tool',
+  'Redesign or Fix',
+];
+
+export const CLIENT_FAQS = [
+  {
+    q: 'What kind of projects can you build for me?',
+    a: 'Business websites, landing pages, custom web apps with logins and dashboards, online stores with cart & payment gateways, and AI-powered tools using the Google Gemini API.',
+  },
+  {
+    q: 'How do we get started on a project?',
+    a: 'Just pick your project type in the form and send a short message describing what you need. I will reply quickly to discuss scope, features, and next steps.',
+  },
+  {
+    q: 'Will my website work well on mobile phones?',
+    a: 'Yes. Every website and app I build is responsive and tested across phones, tablets, and desktop screens before going live.',
+  },
+  {
+    q: 'Can you deploy the site live when it is finished?',
+    a: 'Yes — I can help push your project to GitHub and deploy it live on platforms like Vercel so your customers can visit it immediately.',
+  },
+];

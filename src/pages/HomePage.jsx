@@ -10,15 +10,25 @@ import {
   ShoppingBag,
   Cpu,
   MapPin,
+  CheckCircle2,
 } from 'lucide-react';
-import { PROFILE, PROJECTS, SERVICES, MARQUEE_ITEMS } from '../data/portfolioData';
+import {
+  PROFILE,
+  PROJECTS,
+  SERVICES,
+  MARQUEE_ITEMS,
+  PROCESS_STEPS,
+  WHY_WORK_WITH_ME,
+} from '../data/portfolioData';
 import HeroCanvas from '../components/HeroCanvas';
 import ProjectCard from '../components/ProjectCard';
 import { GithubIcon, LinkedinIcon } from '../components/BrandIcons';
+import useDocumentTitle from '../hooks/useDocumentTitle';
 
 const SERVICE_ICONS = [Layers, Code2, ShoppingBag, Cpu];
 
 export default function HomePage() {
+  useDocumentTitle('Software Developer');
   return (
     <motion.div
       initial={{ opacity: 0, y: 10 }}
@@ -278,6 +288,65 @@ export default function HomePage() {
                 </div>
               );
             })}
+          </div>
+        </div>
+      </section>
+
+      {/* ========================= HOW I WORK (CLIENT PROCESS) ========================= */}
+      <section className="border-t border-[var(--border)] bg-[var(--bg)] py-24">
+        <div className="mx-auto max-w-[1380px] px-5 sm:px-8 lg:px-12">
+          <div className="flex flex-col justify-between gap-6 border-b border-[var(--border)] pb-8 sm:flex-row sm:items-end">
+            <div className="max-w-xl">
+              <div className="font-mono-tech text-[11px] uppercase tracking-[0.2em] text-[#d8ff4b]">
+                How I Work
+              </div>
+              <h2 className="mt-2.5 font-display text-3xl font-semibold tracking-[-0.03em] sm:text-5xl">
+                From idea to live website
+              </h2>
+              <p className="mt-3 text-base text-[var(--fg-muted)]">
+                A simple, clear 4-step process so working together feels effortless from day one.
+              </p>
+            </div>
+            <Link
+              to="/contact"
+              className="btn-shimmer group inline-flex items-center gap-2 self-start rounded-full bg-[#d8ff4b] px-6 py-3 text-xs font-semibold text-[#0a0c08] sm:self-auto"
+            >
+              Start Your Project
+              <ArrowRight size={14} className="transition-transform group-hover:translate-x-0.5" />
+            </Link>
+          </div>
+
+          <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+            {PROCESS_STEPS.map((item) => (
+              <div key={item.step} className="card-elevated rounded-[22px] p-6">
+                <div className="font-mono-tech text-xs font-semibold text-[#d8ff4b]">
+                  STEP {item.step}
+                </div>
+                <h3 className="mt-3 font-display text-xl font-semibold tracking-tight">
+                  {item.title}
+                </h3>
+                <p className="mt-2 text-sm leading-relaxed text-[var(--fg-muted)]">
+                  {item.description}
+                </p>
+              </div>
+            ))}
+          </div>
+
+          {/* Why Work With Me Trust Strip */}
+          <div className="mt-10 grid gap-4 rounded-[24px] border border-[var(--border)] bg-[#0f110e] p-6 sm:grid-cols-2 lg:grid-cols-4 lg:p-7">
+            {WHY_WORK_WITH_ME.map((item) => (
+              <div key={item.title} className="flex items-start gap-3">
+                <CheckCircle2 size={18} className="mt-0.5 shrink-0 text-[#d8ff4b]" />
+                <div>
+                  <div className="font-display text-sm font-semibold text-[var(--fg)]">
+                    {item.title}
+                  </div>
+                  <p className="mt-1 text-xs leading-relaxed text-[var(--fg-muted)]">
+                    {item.detail}
+                  </p>
+                </div>
+              </div>
+            ))}
           </div>
         </div>
       </section>

@@ -9,11 +9,13 @@ import {
   Cpu,
   MapPin,
 } from 'lucide-react';
-import { PROFILE, SERVICES, SKILL_GROUPS } from '../data/portfolioData';
+import { PROFILE, SERVICES, SKILL_GROUPS, PROCESS_STEPS } from '../data/portfolioData';
+import useDocumentTitle from '../hooks/useDocumentTitle';
 
 const SERVICE_ICONS = [Layers, Code2, ShoppingBag, Cpu];
 
 export default function AboutPage() {
+  useDocumentTitle('About & Skills');
   return (
     <motion.div
       initial={{ opacity: 0, y: 12 }}
@@ -170,6 +172,29 @@ export default function AboutPage() {
                   ))}
                 </div>
               </motion.div>
+            ))}
+          </div>
+        </div>
+
+        {/* Bottom Process + CTA */}
+        <div className="mt-20">
+          <div className="font-mono-tech text-[11px] uppercase tracking-[0.2em] text-[#d8ff4b]">
+            How I Work
+          </div>
+          <h2 className="mt-2 font-display text-3xl font-semibold tracking-[-0.03em] sm:text-4xl">
+            Clear process from start to launch
+          </h2>
+          <div className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+            {PROCESS_STEPS.map((item) => (
+              <div key={item.step} className="card-elevated rounded-[22px] p-6">
+                <div className="font-mono-tech text-xs font-semibold text-[#d8ff4b]">
+                  STEP {item.step}
+                </div>
+                <h3 className="mt-3 font-display text-xl font-semibold">{item.title}</h3>
+                <p className="mt-2 text-sm leading-relaxed text-[var(--fg-muted)]">
+                  {item.description}
+                </p>
+              </div>
             ))}
           </div>
         </div>
