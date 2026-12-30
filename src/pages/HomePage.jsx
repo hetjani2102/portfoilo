@@ -194,7 +194,7 @@ export default function HomePage() {
       </section>
 
       {/* ========================= MARQUEE ========================= */}
-      <div className="overflow-hidden border-y border-[var(--border)] bg-[#0c0e0b] py-4">
+      <div className="overflow-hidden bg-[#0c0e0b] py-4">
         <div className="animate-marquee flex items-center gap-10">
           {[...MARQUEE_ITEMS, ...MARQUEE_ITEMS].map((item, idx) => (
             <div key={idx} className="flex items-center gap-10">
@@ -238,7 +238,7 @@ export default function HomePage() {
       </section>
 
       {/* ========================= CAPABILITIES SNAPSHOT ========================= */}
-      <section className="border-t border-[var(--border)] bg-[#0b0d0a] py-24">
+      <section className="bg-[#0b0d0a] py-24">
         <div className="mx-auto max-w-[1380px] px-5 sm:px-8 lg:px-12">
           <div className="flex flex-col justify-between gap-6 sm:flex-row sm:items-end">
             <div className="max-w-xl">
@@ -293,7 +293,7 @@ export default function HomePage() {
       </section>
 
       {/* ========================= HOW I WORK (CLIENT PROCESS) ========================= */}
-      <section className="border-t border-[var(--border)] bg-[var(--bg)] py-24">
+      <section className="bg-[var(--bg)] py-24">
         <div className="mx-auto max-w-[1380px] px-5 sm:px-8 lg:px-12">
           <div className="flex flex-col justify-between gap-6 border-b border-[var(--border)] pb-8 sm:flex-row sm:items-end">
             <div className="max-w-xl">

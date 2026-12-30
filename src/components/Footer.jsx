@@ -6,7 +6,7 @@ import { GithubIcon, LinkedinIcon } from './BrandIcons';
 
 export default function Footer() {
   return (
-    <footer className="relative mt-auto overflow-hidden border-t border-[var(--border)] bg-[#0b0d0a]">
+    <footer className="relative mt-auto overflow-hidden bg-[#0b0d0a]">
       <div
         className="pointer-events-none absolute inset-x-0 top-0 h-56"
         style={{

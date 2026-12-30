@@ -50,7 +50,7 @@ export default function Navbar() {
     <>
       <header
         className={`fixed left-0 right-0 top-0 z-50 transition-all duration-300 ${
-          scrolled ? 'glass-header py-3' : 'py-5'
+          scrolled ? 'glass-header pb-6 pt-3' : 'py-5'
         }`}
       >
         <div className="mx-auto flex max-w-[1380px] items-center justify-between px-5 sm:px-8 lg:px-12">
