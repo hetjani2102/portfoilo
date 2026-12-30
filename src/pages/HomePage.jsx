@@ -22,6 +22,7 @@ import {
 } from '../data/portfolioData';
 import HeroCanvas from '../components/HeroCanvas';
 import ProjectCard from '../components/ProjectCard';
+import WorldMapCard from '../components/WorldMapCard';
 import { GithubIcon, LinkedinIcon } from '../components/BrandIcons';
 import useDocumentTitle from '../hooks/useDocumentTitle';
 
@@ -87,7 +88,7 @@ export default function HomePage() {
                 {PROFILE.plainPitch}
               </motion.p>
 
-              {/* Tactile Buttons */}
+              {/* Tactile Buttons + World Map */}
               <motion.div
                 initial={{ opacity: 0, y: 12 }}
                 animate={{ opacity: 1, y: 0 }}
@@ -132,6 +133,16 @@ export default function HomePage() {
                     <LinkedinIcon size={17} />
                   </a>
                 </div>
+              </motion.div>
+
+              {/* Global Availability Dotted World Map */}
+              <motion.div
+                initial={{ opacity: 0, y: 16 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.55, delay: 0.34 }}
+                className="mt-8 max-w-2xl"
+              >
+                <WorldMapCard />
               </motion.div>
             </div>
 
