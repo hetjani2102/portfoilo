@@ -120,7 +120,7 @@ body {
   transform: translateY(0%);
 }
 
-/* Seamless borderless sticky header (no horizontal white line!) */
+/* Seamless borderless sticky header (explicit 0px transparent border avoids Tailwind v4 shorthand flash!) */
 .glass-header {
   background: linear-gradient(
     180deg,
@@ -128,7 +128,7 @@ body {
     rgba(8, 9, 8, 0.88) 72%,
     rgba(8, 9, 8, 0) 100%
   );
-  border-bottom: none;
+  border-bottom: 0 solid transparent;
 }
 
 /* Scrollbar */

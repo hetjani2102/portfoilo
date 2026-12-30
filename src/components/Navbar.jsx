@@ -49,7 +49,7 @@ export default function Navbar() {
   return (
     <>
       <header
-        className={`fixed left-0 right-0 top-0 z-50 transition-all duration-300 ${
+        className={`fixed left-0 right-0 top-0 z-50 border-0 transition-[padding,background-color] duration-300 ${
           scrolled ? 'glass-header pb-6 pt-3' : 'py-5'
         }`}
       >
